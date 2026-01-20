@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! My name is ... and I'm a ..., from ....</h2>
+<h2 align="left">Hola, soy Hugo Guzman. Ingeniero en sistemas computaciones con experiencia en desarrollo de paginas y sistemas basados en tecnlogias web.</h2>
 
 ###
 
